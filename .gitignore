@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.env
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# FAISS and SQLite
+*.db
+*.index
+
+# Misc
+.DS_Store
+.vscode/
